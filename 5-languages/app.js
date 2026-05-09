@@ -10,4 +10,6 @@ switch(mes) {
     case 'de':
         console.log('Gutten tag!');
         break;
+    default:
+        console.log('Некорректные данные');
 }
